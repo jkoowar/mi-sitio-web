@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Evidencias - UABC</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #006400, #1a1a1a);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header {
+            max-width: 900px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            padding: 40px;
+            backdrop-filter: blur(10px);
+            margin-bottom: 50px;
+        }
+
+        img.logo {
+            width: 150px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 1.3rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #d1d1d1;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 1.1rem;
+            font-weight: normal;
+            color: #b5b5b5;
+            margin-bottom: 30px;
+        }
+
+        h3 {
+            font-size: 1.4rem;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        h4 {
+            font-size: 1.2rem;
+            color: #ddd;
+            font-weight: normal;
+        }
+
+        section.equipo {
+            max-width: 1100px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            padding: 40px 20px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        section.equipo h2 {
+            color: #fff;
+            margin-bottom: 40px;
+            font-size: 1.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .miembros {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        .miembro {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 20px;
+            width: 200px;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            opacity: 0;
+            transform: translateY(40px);
+        }
+
+        .miembro.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .miembro:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+        }
+
+        .miembro img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .miembro h4 {
+            color: #fff;
+            margin-bottom: 5px;
+        }
+
+        .miembro p {
+            color: #ccc;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            margin-top: 50px;
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="7079a572-6f52-4f22-b2f8-ee555131ffa9.png" alt="Logo UABC" class="logo">
+        <h1>UNIVERSIDAD AUTÓNOMA DE BAJA CALIFORNIA</h1>
+        <h2>FACULTAD DE CIENCIAS QUÍMICAS E INGENIERÍA</h2>
+        <h3>Plan Estratégico de Incorporación TICC en el sector productivo</h3>
+        <h4>“Comercio Minorista de Productos Electrónicos”</h4>
+        <h3 style="margin-top: 20px; font-weight: normal;">Portafolio de Evidencias</h3>
+    </header>
+
+    <!-- Sección del equipo -->
+    <section class="equipo">
+        <h2>Equipo Responsable</h2>
+        <div class="miembros">
+            <!-- Integrante 1 -->
+            <div class="miembro">
+                <img src="foto1.png" alt="Foto de integrante 1">
+                <h4>BELLO MARTINEZ JENNYFER ADANELLI</h4>
+                <p>j2217085@uabc.edu.mx</p>
+            </div>
+            <!-- Integrante 2 -->
+            <div class="miembro">
+                <img src="foto2.jpeg" alt="Foto de integrante 2">
+                <h4>LOPEZ LARA LAURA PATRICIA</h4>
+                <p>laura.lara72@uabc.edu.mx</p>
+            </div>
+            <!-- Integrante 3 -->
+            <div class="miembro">
+                <img src="foto3.jpeg" alt="Foto de integrante 3">
+                <h4>CHAPA GIL ILIANA DAYLIN</h4>
+                <p>Iliana.gil@uabc.edu.mx</p>
+            </div>
+            <!-- Integrante 4 -->
+            <div class="miembro">
+                <img src="foto4.jpeg" alt="Foto de integrante 4">
+                <h4>RENDON ALARCON DIANA ARELY</h4>
+                <p>diana.rendon57@uabc.edu.mx</p>
+            </div>
+            <!-- Integrante 5 -->
+            <div class="miembro">
+                <img src="foto5.jpeg" alt="Foto de integrante 5">
+                <h4>ORTIZ RODRIGUEZ DANA YARETH</h4>
+                <p>dana.ortiz@uabc.edu.mx</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2025 Universidad Autónoma de Baja California
+    </footer>
+
+    <script>
+        // Animación al hacer scroll
+        const miembros = document.querySelectorAll('.miembro');
+
+        const mostrarMiembros = () => {
+            const triggerBottom = window.innerHeight * 0.85;
+            miembros.forEach(m => {
+                const boxTop = m.getBoundingClientRect().top;
+                if (boxTop < triggerBottom) {
+                    m.classList.add('visible');
+                }
+            });
+        };
+
+        window.addEventListener('scroll', mostrarMiembros);
+        window.addEventListener('load', mostrarMiembros);
+    </script>
+</body>
+</html>
+
